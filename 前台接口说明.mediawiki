@@ -12,13 +12,19 @@
 | name
 | string
 | 否
-| 
-| 设备uuid
+| 自动分配
+| 昵称
 |- 
-| vercode
+|mobile
 | string
 | 是
 | 无
-| 验证码
+| 手机号
+|- 
+|password
+| string
+| 是
+| 无
+| 密码
 |}
 
