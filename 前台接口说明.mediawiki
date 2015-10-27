@@ -1,0 +1,25 @@
+===用户注册===
+;请求地址:/api/oauth/accounts
+;请求方式:post
+;接口参数
+{| border="1" cellspacing="0" cellpadding="1" align="left" 
+!  style="background:#009933;color:#ffffff"|参数
+!  style="background:#009933;color:#ffffff"|类型
+!  style="background:#009933;color:#ffffff"|是否必须
+!  style="background:#009933;color:#ffffff"|默认值
+!  style="background:#009933;color:#ffffff"|描述
+|- 
+| deviceToken
+| string
+| 是
+| 无
+| 设备uuid
+|- 
+| vercode
+| string
+| 是
+| 无
+| 验证码
+|}
+
+
