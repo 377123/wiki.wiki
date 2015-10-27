@@ -14,13 +14,11 @@
 | 否
 | 
 | 设备uuid
-| 设备uuid
 |- 
 | vercode
 | string
 | 是
 | 无
 | 验证码
-| 设备uuid
 |}
 
