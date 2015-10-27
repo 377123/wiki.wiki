@@ -9,10 +9,11 @@
 !  style="background:#009933;color:#ffffff"|默认值
 !  style="background:#009933;color:#ffffff"|描述
 |- 
-| deviceToken
+| name
 | string
-| 是
-| 无
+| 否
+| 
+| 设备uuid
 | 设备uuid
 |- 
 | vercode
@@ -20,6 +21,6 @@
 | 是
 | 无
 | 验证码
+| 设备uuid
 |}
-
 
